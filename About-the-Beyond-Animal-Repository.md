@@ -4,3 +4,4 @@ This repository is for all coding files that are for Beyond Animal, but don't fi
 
 Anyone from Beyond Animal (or if a vegan coder not on Beyond Animal - please designate into a separate file if so) can add their own coding-related files here. This allows all users to read and work on each other's projects as desired.
 
+It's a file repository especially for the [technocopea group](https://beyondanimal.com/group/view/technocopea-Ed9tHjXS-I) to facilitate helping each other on programming and other technical concerns there.
